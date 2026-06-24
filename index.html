@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Weather App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="weather-container" id="containerPrincipal">
+      <div class="lightning-effect" id="efeitoRaio"></div>
+
+      <header class="weather-header">
+        <h1>Descubra o Clima</h1>
+        <div class="search-box">
+          <input
+            type="text"
+            id="inputCidade"
+            placeholder="Digite o nome da cidade..."
+          />
+          <button id="btnBuscar">Buscar</button>
+        </div>
+      </header>
+
+      <main class="weather-body" id="weatherBody">
+        <div class="main-info">
+          <h2 id="nomeCidade">Digite uma cidade...</h2>
+          <div class="weather-icon" id="climaIcone">🌍</div>
+          <div class="temp-container">
+            <span id="temperatura">--</span><span class="graus">°C</span>
+          </div>
+          <p id="descricaoClima">Aguardando busca...</p>
+        </div>
+
+        <div class="details-grid">
+          <div class="detail-card">
+            <span class="detail-label">Umidade</span>
+            <span class="detail-value" id="umidade">--</span>
+          </div>
+          <div class="detail-card">
+            <span class="detail-label">Vento</span>
+            <span class="detail-value" id="vento">--</span>
+          </div>
+        </div>
+
+        <div class="forecast-section">
+          <h3>Próximos Dias</h3>
+          <div class="forecast-container" id="previsaoSemana"></div>
+        </div>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
